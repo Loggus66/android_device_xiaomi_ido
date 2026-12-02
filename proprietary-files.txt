@@ -74,7 +74,6 @@ vendor/lib/libmmjpeg.so|cb21a0ef6751578c52e450dc612a7a894a5c4746
 vendor/lib/libmmqjpeg_codec.so|716d4df63afba2a3c791e5f84ffe5da1fb96267e
 vendor/lib/libmorpho_panorama_gp.so
 vendor/lib/liboemcamera.so
-vendor/lib/libqcom_omx.so
 vendor/lib/libqomx_jpegdec.so
 vendor/lib/libqomx_jpegenc.so|ab7407926128697ab086a69f8834e1cf76932946
 
@@ -311,7 +310,6 @@ etc/firmware/a420_pfp.fw:vendor/firmware/a420_pfp.fw|ceb61d9f1385b3f2956d72f33e0
 etc/firmware/a420_pm4.fw:vendor/firmware/a420_pm4.fw|96addc1f5cb6dd3a57fc40ef0a6ba8721d5b601f
 
 # Media
-lib/libOmxVdecHevc.so:vendor/lib/libOmxVdecHevc.so
 vendor/lib/libOmxAacDec.so
 vendor/lib/libOmxEvrcDec.so
 vendor/lib/libOmxQcelp13Dec.so

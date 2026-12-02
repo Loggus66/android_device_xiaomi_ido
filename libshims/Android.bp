@@ -19,3 +19,56 @@ cc_library_shared {
     srcs: ["audioclient.cpp"],
 }
 
+// Retained legacy consumers use exact SDK-27 HIDL DT_NEEDED filenames.
+// Build the complete current generated interfaces from in-tree .hal sources;
+// these are not forwarding stubs and do not require a VNDK-27 runtime.
+cc_library_shared {
+    name: "android.hidl.base@1.0-vendor",
+    vendor: true,
+    stem: "android.hidl.base@1.0",
+    compile_multilib: "64",
+    defaults: ["hidl-module-defaults"],
+    generated_sources: ["android.hidl.base@1.0_genc++"],
+    generated_headers: ["android.hidl.base@1.0_genc++_headers"],
+    shared_libs: [
+        "libhidlbase",
+        "liblog",
+        "libutils",
+        "libcutils",
+    ],
+}
+
+cc_library_shared {
+    name: "android.hardware.gnss@1.0-v27",
+    vendor: true,
+    stem: "android.hardware.gnss@1.0-v27",
+    compile_multilib: "64",
+    defaults: ["hidl-module-defaults"],
+    srcs: ["gnss_v27_compat.cpp"],
+    generated_sources: ["android.hardware.gnss@1.0_genc++"],
+    generated_headers: ["android.hardware.gnss@1.0_genc++_headers"],
+    shared_libs: [
+        "libhidlbase",
+        "liblog",
+        "libutils",
+        "libcutils",
+    ],
+}
+
+cc_library_shared {
+    name: "android.frameworks.sensorservice@1.0_27",
+    vendor: true,
+    stem: "android.frameworks.sensorservice@1.0_27",
+    compile_multilib: "64",
+    defaults: ["hidl-module-defaults"],
+    srcs: ["sensorservice_v27_compat.cpp"],
+    generated_sources: ["android.frameworks.sensorservice@1.0_genc++"],
+    generated_headers: ["android.frameworks.sensorservice@1.0_genc++_headers"],
+    shared_libs: [
+        "android.hardware.sensors@1.0",
+        "libhidlbase",
+        "liblog",
+        "libutils",
+        "libcutils",
+    ],
+}

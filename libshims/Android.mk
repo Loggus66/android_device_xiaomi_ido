@@ -41,3 +41,10 @@ LOCAL_MODULE := libprotobuf_shim
 LOCAL_MODULE_TAGS := optional
 LOCAL_VENDOR_MODULE := true
 include $(BUILD_SHARED_LIBRARY)
+
+# Keep the full legacy libprotobuf-old-lite blob for libwvdrmengine.so.
+# external/protobuf is version 3.9.1 and does not export this old ABI.
+
+# The legacy HIDL base, GNSS, and sensor-service filenames are provided by
+# source-generated vendor libraries in libshims/Android.bp. No VNDK-27 SDK
+# configuration or runtime is required.
