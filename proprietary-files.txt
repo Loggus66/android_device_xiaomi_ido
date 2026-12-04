@@ -346,10 +346,8 @@ vendor/lib64/libqdp.so|bbd685eaed4105726a05e9623962317455ada58a
 vendor/lib64/libqmi_cci.so|3402ac8287fdb97a471c6fc9965fbed8dbf7ae1a
 vendor/lib64/libqmi_client_helper.so|996702c1d43d330b14ed4c289094934c5e35e208
 vendor/lib64/libqmi_client_qmux.so|f548e7fd30393ac03d51600ad65ded61093a21b8
--vendor/lib64/libqmi_encdec.so|1588cf86a211e3169a1406d614ee2425f163c20e
 vendor/lib64/libqmiservices.so|c75dcb0db24b1968f467fcd1a9e8449c9ddfd217
 vendor/lib64/libqmi.so|05fc733f305e364ef5dc56960837857b81ca9042
--vendor/lib64/libsmemlog.so|6f93a19a86154ee0042e9f6a6db8e13740056295
 vendor/lib/libdiag.so|5cae33cc79a68c8916a133de617f4cbecbef98ac
 vendor/lib/libdsi_netctrl.so|07094bcd98de5d91f0e1db444f0fe67e2c8e7990
 vendor/lib/libdsutils.so|d4bf9e98c65fe8adb36cad85ebf48526137b30be
@@ -360,10 +358,8 @@ vendor/lib/libqdp.so|da49dfa248e3eccc9273d686caff8063428217e2
 vendor/lib/libqmi_cci.so|eef6bba94332795ac622b1e682122c3517d0a4e1
 vendor/lib/libqmi_client_helper.so|aea48215726c8df37e4ab27a747ef2178bbb5fe6
 vendor/lib/libqmi_client_qmux.so|9f296dd1b6a7f4ebd12773351f6fd37b7a42fb12
--vendor/lib/libqmi_encdec.so|124cd8ab6ed24f2b315ece15e18a2345815d6901
 vendor/lib/libqmiservices.so|25e8803032ab9c191ffcf45507286abc72460c7d
 vendor/lib/libqmi.so|5251426638ec6ace5e399e9c541f3c846acb9f52
--vendor/lib/libsmemlog.so|b87c633d0faa143db4744bd17de5b03d600df15e
 
 # Radio
 -app/shutdownlistener/shutdownlistener.apk:vendor/app/shutdownlistener/shutdownlistener.apk|39061bdec43a83c496f7ad4d8faed54317efb0ef
