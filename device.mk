@@ -101,7 +101,17 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # GPS
 PRODUCT_PACKAGES += \
     android.hardware.gnss@1.0 \
-    gps.msm8916
+    gps.msm8916 \
+    libcurl.vendor \
+    libgnss \
+    libgps.utils \
+    libloc_api_v02 \
+    libloc_core \
+    libloc_ds_api \
+    libloc_pla \
+    libloc_stub \
+    liblocation_api \
+    loc_launcher
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/gps/flp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/flp.conf \
