@@ -102,7 +102,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_PACKAGES += \
     android.hardware.gnss@1.0 \
     gps.msm8916 \
-    libcurl.vendor \
+    libcurl_vendor \
     libgnss \
     libgps.utils \
     libloc_api_v02 \
